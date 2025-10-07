@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basis Data - Rommy Aprian</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #9ccdff;
+            color: #333;
+        }
+        header {
+            background-color: #aacc00;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        nav {
+            background-color: #004c99;
+            text-align: center;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            background-color: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        article {
+            margin-bottom: 40px;
+        }
+        h1, h2 {
+            color: #9ccdff;
+        }
+        ul, ol {
+            margin-left: 25px;
+        }
+        .video {
+            text-align: center;
+            margin: 20px 0;
+        }
+        iframe {
+            width: 80%;
+            height: 400px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Basis Data</h1>
+        <p>Oleh Rommy Aprian</p>
+    </header>
+
+    <main>
+        <!-- ================= POST 1 ================= -->
+        <article id="post1">
+            <h2>Post 1: Tata Cara Instalasi MySQL</h2>
+            <p><strong>Tanggal:</strong> 6 Oktober 2025</p>
+            <p>MySQL adalah salah satu sistem manajemen basis data (DBMS) yang paling populer di dunia. Banyak digunakan oleh pengembang web, dosen, dan mahasiswa. Berikut langkah-langkah instalasi MySQL di Windows.</p>
+
+            <h3>Langkah-langkah Instalasi</h3>
+            <ol>
+                <li><strong>Download MySQL Installer</strong><br>
+                    Buka situs resmi <a href="https://dev.mysql.com/downloads/installer/" target="_blank">MySQL Installer</a> dan pilih versi untuk Windows.</li><br>
+
+                <li><strong>Jalankan Installer</strong><br>
+                    Setelah diunduh, buka file <code>.msi</code> dan pilih “Full Setup”.</li><br>
+
+                <li><strong>Konfigurasi Server</strong><br>
+                    Pilih versi MySQL Server terbaru, atur port default <code>3306</code>, dan buat password untuk user root.</li><br>
+
+                <li><strong>Selesai dan Tes Koneksi</strong><br>
+                    Buka MySQL Workbench, masukkan password root, dan klik <em>Test Connection</em>.</li>
+            </ol>
+
+            <div class="video">
+                <h3>Video Tutorial YouTube</h3>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/DdjiwZWfj6A?si=AIHLJvCju_Mu_hgT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <p><em>Cara Install MySQL di Windows</em></p>
+            </div>
+
+            <p>Setelah langkah-langkah di atas selesai, MySQL sudah siap digunakan. Kamu bisa mulai membuat database pertama menggunakan Workbench atau Command Line.</p>
+        </article>
+
+        <!-- ================= POST 2 ================= -->
+        <article id="post2">
+            <h2>Post 2: Apa Itu Atribut, Entitas, dan Relasi dalam ERD</h2>
+            <p><strong>Tanggal:</strong> 6 Oktober 2025</p>
+            <p>Entity Relationship Diagram (ERD) adalah alat bantu yang digunakan untuk menggambarkan struktur logis dari sebuah basis data. ERD membantu memahami bagaimana data saling terhubung.</p>
+
+            <h3>1. Entitas</h3>
+            <p>Entitas adalah objek atau hal nyata yang datanya akan disimpan dalam database. Contoh: <em>Mahasiswa</em>, <em>Dosen</em>, <em>Mata Kuliah</em>.</p>
+
+            <h3>2. Atribut</h3>
+            <p>Atribut adalah ciri atau properti dari entitas. Contoh: entitas Mahasiswa memiliki atribut <code>NIM</code>, <code>Nama</code>, <code>Alamat</code>, dan <code>Tanggal_Lahir</code>.</p>
+
+            <h3>3. Relasi</h3>
+            <p>Relasi adalah hubungan antara dua atau lebih entitas. Contoh: Mahasiswa <em>mengambil</em> Mata Kuliah atau Dosen <em>mengajar</em> Mata Kuliah.</p>
+        </article>
+    </main>
+
+   
+</body>
+</html>
